@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-11-25",
+  "due_soon_days": 7,
+  "assets": [
+    {
+      "id": "L-17",
+      "label": "Label printer",
+      "inspection": {
+        "checked_on": "2026-10-25",
+        "next_due": "2026-12-15",
+        "follow_up_open": false
+      }
+    },
+    {
+      "id": "M-03",
+      "label": "Meter bench",
+      "inspection": {
+        "checked_on": "2026-11-02",
+        "next_due": "2026-12-02",
+        "follow_up_open": false
+      }
+    },
+    {
+      "id": "C-29",
+      "label": "Camera cart",
+      "inspection": {
+        "checked_on": "2026-10-10",
+        "next_due": "2026-11-20",
+        "follow_up_open": false
+      }
+    },
+    {
+      "id": "D-44",
+      "label": "Demo tablet",
+      "inspection": null
+    },
+    {
+      "id": "I-12",
+      "label": "Inventory scanner",
+      "inspection": {
+        "checked_on": "2026-11-17",
+        "next_due": "2026-12-17",
+        "follow_up_open": true
+      }
+    }
+  ]
+}

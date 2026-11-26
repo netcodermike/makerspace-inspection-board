@@ -1,0 +1,55 @@
+{
+  "command": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "app.ps1"
+  ],
+  "expected": {
+    "as_of": "2026-11-25",
+    "record_counts": {
+      "current": 1,
+      "due_soon": 1,
+      "overdue": 1,
+      "missing": 1,
+      "follow_up": 1
+    },
+    "assets": [
+      {
+        "id": "L-17",
+        "label": "Label printer",
+        "status": "current",
+        "next_due": "2026-12-15",
+        "days_to_due": 20
+      },
+      {
+        "id": "M-03",
+        "label": "Meter bench",
+        "status": "due_soon",
+        "next_due": "2026-12-02",
+        "days_to_due": 7
+      },
+      {
+        "id": "C-29",
+        "label": "Camera cart",
+        "status": "overdue",
+        "next_due": "2026-11-20",
+        "days_to_due": -5
+      },
+      {
+        "id": "D-44",
+        "label": "Demo tablet",
+        "status": "missing",
+        "next_due": null,
+        "days_to_due": null
+      },
+      {
+        "id": "I-12",
+        "label": "Inventory scanner",
+        "status": "follow_up",
+        "next_due": "2026-12-17",
+        "days_to_due": 22
+      }
+    ]
+  }
+}
