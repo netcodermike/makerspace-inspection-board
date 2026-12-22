@@ -77,11 +77,11 @@ function Invoke-Analysis($data) {
         $counts[$status]++
         [ordered]@{ id = $id; label = $label; status = $status; next_due = $due; days_to_due = $days }
     })
-    return [ordered]@{ as_of = $data['as_of']; record_counts = $counts; assets = $report }
+    return [ordered]@{ as_of = $data['as_of']; due_today = @($report | Where-Object { $_.days_to_due -eq 0 } | ForEach-Object { $_.id }); record_counts = $counts; assets = $report }
 }
 
 try {
-    $payload = Get-Content -LiteralPath $InputPath -Raw | ConvertFrom-Json -AsHashtable
+    $payload = Get-Content -LiteralPath $InputPath -Raw | ConvertFrom-Json -AsHashtable -NoEnumerate
     if ($payload -isnot [System.Collections.IDictionary]) { throw 'Input must be a JSON object' }
     Invoke-Analysis $payload | ConvertTo-Json -Depth 30 -Compress
 } catch {

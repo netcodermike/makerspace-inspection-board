@@ -19,3 +19,9 @@ Use yyyy-MM-dd dates and a due-soon window of 0–365 calendar days. Supply a un
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `due_today`
+
+IDs with inspection dates due today, including assets with open follow-up items.
+
+Supply a single JSON object. A surrounding array is rejected even if it contains just one object.
